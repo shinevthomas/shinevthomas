@@ -68,8 +68,8 @@ A multi-tenant HCM and Indian Statutory Payroll platform with PostgreSQL 16 UUID
 
 ---
 
-### 3. Endpoint Reconciliation Platform
-An automated security telemetry reconciliation dashboard correlating endpoint data across Snipe-IT (ITAM), Wazuh (SIEM/XDR), and Trend Micro Vision One (EDR) to identify unmanaged devices and coverage gaps.
+### 3. Endpoint Reconciliation Platform *(ATI Robotics)*
+An automated security telemetry reconciliation dashboard built for my current company, **ATI Robotics**, correlating endpoint data across Snipe-IT (ITAM), Wazuh (SIEM/XDR), and Trend Micro Vision One (EDR) to identify unmanaged devices and coverage gaps.
 
 **Tech Stack:** `Python` `FastAPI` `PostgreSQL` `Wazuh` `Trend Micro` `Snipe-IT`
 
@@ -85,7 +85,17 @@ A full-stack business management application designed to manage inventory, sales
 
 ---
 
-### 5. Developer Portfolio
+### 5. BoomBaangh Website
+A responsive brand & product showcase website built with React and Vite, optimized for SEO (structured metadata, Open Graph, sitemap, and robots.txt) and deployed on Vercel.
+
+**Tech Stack:** `React.js` `Vite` `JavaScript` `CSS` `SEO` `Vercel`
+
+🔗 **Repository:** https://github.com/shinevthomas/boombangh-website  
+🌐 **Live Website:** https://boombangh-website.vercel.app
+
+---
+
+### 6. Developer Portfolio
 Personal engineering and cybersecurity portfolio showcasing projects, architecture, and live deployments.
 
 **Tech Stack:** `React.js` `Vite` `JavaScript` `CSS` `Vercel`
