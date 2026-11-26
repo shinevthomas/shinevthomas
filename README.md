@@ -46,29 +46,52 @@ Currently pursuing an **MCA in Cybersecurity & AI**, building on my **Bachelor o
 
 ---
 
-## 🚀 Featured Project
+## 🚀 Featured Projects
 
-### SmartBiz ERP
+### 1. AegisSec — Enterprise ASPM & DevSecOps Platform
+An Application Security Posture Management (ASPM) platform that automates multi-vector scanning (Secrets Detection, SAST for SQL Injection/CWE-89, and SCA CVE audits), enforces CI/CD quality gates, exports OASIS SARIF 2.1.0 reports, and provides a live web control room.
 
-A full-stack business management application designed to manage:
+**Tech Stack:** `Python` `OASIS SARIF 2.1.0` `Docker` `GitHub Actions` `REST API`
 
-- Inventory
-- Sales & POS
-- Customers
-- Invoices
-- Reports
-- Dashboard analytics
-- Authentication & role-based access
+🔗 **Repository:** https://github.com/shinevthomas/aegis-sec  
+🌐 **Live Demo:** https://aegis-sec.onrender.com
 
-**Tech Stack:**
+---
 
-`React.js` `Node.js` `Express.js` `MongoDB` `Mongoose` `REST API` `JWT` `Axios`
+### 2. HRAstra — Enterprise Cloud HCM & Statutory Payroll Platform
+A multi-tenant HCM and Indian Statutory Payroll platform with PostgreSQL 16 UUID isolation across 18 relational schemas, automated EPF/ESIC/PT/TDS payroll, Form 12BB tax comparator, shift rostering, biometric IoT webhook, and 4-way exit clearance.
 
-🔗 **Repository:**  
-https://github.com/shinevthomas/Smartbiz-erp
+**Tech Stack:** `Node.js` `Express.js` `PostgreSQL 16` `Docker` `Vercel` `IEEE 830 SRS`
 
-🌐 **Live Application:**  
-https://smartbiz-erp-eight.vercel.app
+🔗 **Repository:** https://github.com/shinevthomas/hrastra  
+🌐 **Live Application:** https://hrastra-demo.vercel.app
+
+---
+
+### 3. Endpoint Reconciliation Platform
+An automated security telemetry reconciliation dashboard correlating endpoint data across Snipe-IT (ITAM), Wazuh (SIEM/XDR), and Trend Micro Vision One (EDR) to identify unmanaged devices and coverage gaps.
+
+**Tech Stack:** `Python` `FastAPI` `PostgreSQL` `Wazuh` `Trend Micro` `Snipe-IT`
+
+---
+
+### 4. SmartBiz ERP
+A full-stack business management application designed to manage inventory, sales & POS, customers, invoices, reports, dashboard analytics, and JWT role-based access control.
+
+**Tech Stack:** `React.js` `Node.js` `Express.js` `MongoDB` `Mongoose` `REST API` `JWT` `Axios`
+
+🔗 **Repository:** https://github.com/shinevthomas/Smartbiz-erp  
+🌐 **Live Application:** https://smartbiz-erp-eight.vercel.app
+
+---
+
+### 5. Developer Portfolio
+Personal engineering and cybersecurity portfolio showcasing projects, architecture, and live deployments.
+
+**Tech Stack:** `React.js` `Vite` `JavaScript` `CSS` `Vercel`
+
+🔗 **Repository:** https://github.com/shinevthomas/shine-portfolio  
+🌐 **Live Site:** https://shine-portfolio-sigma.vercel.app
 
 ---
 
